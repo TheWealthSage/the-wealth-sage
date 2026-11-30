@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">A simple system for combining multiple income streams</title>
+<desc id="desc">Four income streams—primary job, freelance work, rental income, and digital sales—are recorded separately, checked for costs and tax reserves, then combined into one household money plan.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111719"/><stop offset="1" stop-color="#07090b"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f2d697"/><stop offset=".55" stop-color="#c7a66a"/><stop offset="1" stop-color="#90672e"/></linearGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<circle cx="1000" cy="70" r="250" fill="#c7a66a" opacity=".06"/>
+<text x="65" y="70" fill="#c7a66a" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="4">THE WEALTH SAGE • MONEY SYSTEMS</text>
+<text x="65" y="133" fill="#f1ecdf" font-family="Georgia,serif" font-size="43" font-weight="700">Many sources. One clear plan.</text>
+<text x="67" y="172" fill="#a9aaa5" font-family="Arial,sans-serif" font-size="17">Track each stream first. Combine only the money actually available.</text>
+<g transform="translate(65 220)">
+ <rect width="240" height="155" rx="13" fill="#131a1c" stroke="#c7a66a" stroke-opacity=".6"/>
+ <circle cx="42" cy="42" r="22" fill="#c7a66a" fill-opacity=".16" stroke="#c7a66a"/>
+ <path d="M31 43H53M42 31V55" stroke="#f0d495" stroke-width="3" stroke-linecap="round"/>
+ <text x="28" y="91" fill="#f2eee6" font-family="Arial,sans-serif" font-size="18" font-weight="700">Primary job</text>
+ <text x="28" y="119" fill="#a9aaa5" font-family="Arial,sans-serif" font-size="13">Reliable take-home pay</text>
+ <rect x="28" y="135" width="75" height="4" rx="2" fill="url(#gold)"/>
+</g>
+<g transform="translate(335 220)">
+ <rect width="240" height="155" rx="13" fill="#131a1c" stroke="#c7a66a" stroke-opacity=".6"/>
+ <circle cx="42" cy="42" r="22" fill="#c7a66a" fill-opacity=".16" stroke="#c7a66a"/>
+ <path d="M30 50L42 32L54 50M34 51H50" fill="none" stroke="#f0d495" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="28" y="91" fill="#f2eee6" font-family="Arial,sans-serif" font-size="18" font-weight="700">Freelance</text>
+ <text x="28" y="119" fill="#a9aaa5" font-family="Arial,sans-serif" font-size="13">Project-based payments</text>
+ <rect x="28" y="135" width="75" height="4" rx="2" fill="url(#gold)"/>
+</g>
+<g transform="translate(65 400)">
+ <rect width="240" height="155" rx="13" fill="#131a1c" stroke="#c7a66a" stroke-opacity=".6"/>
+ <circle cx="42" cy="42" r="22" fill="#c7a66a" fill-opacity=".16" stroke="#c7a66a"/>
+ <path d="M29 51V39L42 29L55 39V51H29ZM37 51V42H47V51" fill="none" stroke="#f0d495" stroke-width="2.5" stroke-linejoin="round"/>
+ <text x="28" y="91" fill="#f2eee6" font-family="Arial,sans-serif" font-size="18" font-weight="700">Rental income</text>
+ <text x="28" y="119" fill="#a9aaa5" font-family="Arial,sans-serif" font-size="13">After property costs</text>
+ <rect x="28" y="135" width="75" height="4" rx="2" fill="url(#gold)"/>
+</g>
+<g transform="translate(335 400)">
+ <rect width="240" height="155" rx="13" fill="#131a1c" stroke="#c7a66a" stroke-opacity=".6"/>
+ <circle cx="42" cy="42" r="22" fill="#c7a66a" fill-opacity=".16" stroke="#c7a66a"/>
+ <rect x="30" y="32" width="24" height="20" rx="3" fill="none" stroke="#f0d495" stroke-width="2.5"/>
+ <path d="M34 38H50M34 44H45" stroke="#f0d495" stroke-width="2" stroke-linecap="round"/>
+ <text x="28" y="91" fill="#f2eee6" font-family="Arial,sans-serif" font-size="18" font-weight="700">Digital sales</text>
+ <text x="28" y="119" fill="#a9aaa5" font-family="Arial,sans-serif" font-size="13">After platform fees</text>
+ <rect x="28" y="135" width="75" height="4" rx="2" fill="url(#gold)"/>
+</g>
+<g fill="none" stroke="#c7a66a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M305 297H610V355H650"/>
+ <path d="M575 297H610"/>
+ <path d="M305 477H610V405H650"/>
+ <path d="M575 477H610"/>
+ <path d="M637 345L651 380L637 415"/>
+</g>
+<g transform="translate(670 298)">
+ <rect width="465" height="190" rx="15" fill="#171b19" stroke="#c7a66a" stroke-width="1.5"/>
+ <text x="232" y="43" text-anchor="middle" fill="#c7a66a" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2">CHECK BEFORE COMBINING</text>
+ <g font-family="Arial,sans-serif" font-size="17" fill="#f1ecdf">
+  <circle cx="88" cy="83" r="5" fill="#c7a66a"/><text x="105" y="89">Confirm the money has arrived</text>
+  <circle cx="88" cy="119" r="5" fill="#c7a66a"/><text x="105" y="125">Subtract work and property costs</text>
+  <circle cx="88" cy="155" r="5" fill="#c7a66a"/><text x="105" y="161">Set aside applicable tax reserves</text>
+ </g>
+</g>
+<path d="M902 489V535" stroke="#c7a66a" stroke-width="3" stroke-linecap="round"/>
+<path d="M893 526L902 537L911 526" fill="none" stroke="#c7a66a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="670" y="550" width="465" height="66" rx="12" fill="#c7a66a" fill-opacity=".13" stroke="#c7a66a" stroke-opacity=".5"/>
+<text x="902" y="578" text-anchor="middle" fill="#f2d697" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2">ONE HOUSEHOLD PLAN</text>
+<text x="902" y="601" text-anchor="middle" fill="#eee8dc" font-family="Georgia,serif" font-size="22">Reliable baseline + assigned extra income</text>
+</svg>
