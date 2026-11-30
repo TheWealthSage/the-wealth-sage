@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">Illustrative allocation of four income streams</title>
+<desc id="desc">An illustrative household receives 2600 dollars from a primary job and 1400 dollars in net available income from freelance work, rental income, and digital sales. The 2600 dollar salary funds a core plan, while the 1400 dollars is allocated to sinking funds, a cash buffer, extra debt payments, long-term savings, and flexible spending.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111719"/><stop offset="1" stop-color="#07090b"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f2d697"/><stop offset="1" stop-color="#98703a"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<text x="65" y="72" fill="#c7a66a" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="4">ILLUSTRATIVE MONTHLY MONEY MAP</text>
+<text x="65" y="130" fill="#f1ecdf" font-family="Georgia,serif" font-size="41" font-weight="700">Give every income stream a job.</text>
+<text x="67" y="170" fill="#a9aaa5" font-family="Arial,sans-serif" font-size="16">Example: amounts are net cash available for the household.</text>
+
+<rect x="65" y="218" width="1070" height="110" rx="14" fill="#141a1b" stroke="#c7a66a" stroke-opacity=".45"/>
+<g font-family="Arial,sans-serif">
+ <text x="95" y="255" fill="#c7a66a" font-size="13" font-weight="700" letter-spacing="1">PRIMARY JOB</text>
+ <text x="95" y="302" fill="#f1ecdf" font-family="Georgia,serif" font-size="37" font-weight="700">$2,600</text>
+ <path d="M355 236V310" stroke="#3d4541"/>
+ <text x="390" y="255" fill="#c7a66a" font-size="13" font-weight="700" letter-spacing="1">ADDITIONAL SOURCES</text>
+ <text x="390" y="302" fill="#f1ecdf" font-family="Georgia,serif" font-size="37" font-weight="700">$1,400</text>
+ <path d="M675 236V310" stroke="#3d4541"/>
+ <text x="710" y="255" fill="#c7a66a" font-size="13" font-weight="700" letter-spacing="1">TOTAL AVAILABLE</text>
+ <text x="710" y="302" fill="#f2d697" font-family="Georgia,serif" font-size="37" font-weight="700">$4,000</text>
+</g>
+<text x="65" y="375" fill="#d9cfbb" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="1">THE PRIMARY PAY FUNDS THE CORE PLAN • ADDITIONAL INCOME IS ALLOCATED WHEN RECEIVED</text>
+<g transform="translate(65 408)">
+ <rect width="500" height="202" rx="13" fill="#141a1b" stroke="#c7a66a" stroke-opacity=".45"/>
+ <text x="28" y="42" fill="#c7a66a" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2">CORE HOUSEHOLD PLAN</text>
+ <text x="28" y="105" fill="#f1ecdf" font-family="Georgia,serif" font-size="48" font-weight="700">$2,600</text>
+ <text x="28" y="137" fill="#a9aaa5" font-family="Arial,sans-serif" font-size="15">Housing • food • transport • basic bills</text>
+ <rect x="28" y="160" width="440" height="13" rx="6" fill="#333a37"/>
+ <rect x="28" y="160" width="286" height="13" rx="6" fill="url(#gold)"/>
+ <text x="28" y="193" fill="#a9aaa5" font-family="Arial,sans-serif" font-size="12">Built around the primary take-home income</text>
+</g>
+<g transform="translate(590 408)">
+ <rect width="545" height="202" rx="13" fill="#141a1b" stroke="#c7a66a" stroke-opacity=".45"/>
+ <text x="28" y="42" fill="#c7a66a" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2">ALLOCATE THE EXTRA $1,400</text>
+ <g font-family="Arial,sans-serif" font-size="14" fill="#eee8dc">
+  <text x="28" y="78">Sinking funds</text><text x="510" y="78" text-anchor="end" font-weight="700">$300</text>
+  <text x="28" y="105">Cash buffer</text><text x="510" y="105" text-anchor="end" font-weight="700">$350</text>
+  <text x="28" y="132">Extra debt payments</text><text x="510" y="132" text-anchor="end" font-weight="700">$250</text>
+  <text x="28" y="159">Long-term savings</text><text x="510" y="159" text-anchor="end" font-weight="700">$300</text>
+  <text x="28" y="186">Flexible spending</text><text x="510" y="186" text-anchor="end" font-weight="700">$200</text>
+ </g>
+ <rect x="0" y="0" width="545" height="202" rx="13" fill="none" stroke="#c7a66a" stroke-opacity=".15"/>
+</g>
+<text x="65" y="648" fill="#7f8580" font-family="Arial,sans-serif" font-size="12">Example only. Variable income is not guaranteed; taxes, costs, debt priorities, and local rules differ.</text>
+</svg>
